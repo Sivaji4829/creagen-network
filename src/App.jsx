@@ -177,9 +177,6 @@ const PngLogoPlaceholder = ({ isVisible, delay = 0 }) => {
                 className="w-full h-full object-contain rounded-full"
                 onError={(e) => { e.target.onerror = null; e.target.src="https://placehold.co/128x128/0A0A0A/EAD199?text=CG+Logo" }}
             />
-            <div className="text-xs text-gold mt-1 absolute bottom-[-1.5rem]">
-                Your Logo Here
-            </div>
         </div>
     );
 };
